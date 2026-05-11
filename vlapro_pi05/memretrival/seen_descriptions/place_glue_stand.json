@@ -1,0 +1,16 @@
+[
+    {
+        "subtask": "Pick up the glue container",
+        "action": "pick",
+        "ee_orientation": "horizontal",
+        "entity_shape": "upright_cylindrical",
+        "target_point": "midpoint"
+    },
+    {
+        "subtask": "Set the glue container on the displaystand",
+        "action": "place",
+        "ee_orientation": "horizontal",
+        "entity_shape": "other",
+        "target_point": "top"
+    }
+]

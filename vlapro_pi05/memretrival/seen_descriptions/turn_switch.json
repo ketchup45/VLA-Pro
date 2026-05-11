@@ -1,0 +1,9 @@
+[
+    {
+        "subtask": "tap bell top",
+        "action": "push",
+        "ee_orientation": "horizontal",
+        "entity_shape": "other",
+        "target_point": "center"
+    }
+]

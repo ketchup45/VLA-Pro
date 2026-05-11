@@ -1,0 +1,16 @@
+[
+    {
+        "subtask": "Grab the bowl",
+        "action": "pick",
+        "ee_orientation": "vertical",
+        "entity_shape": "open_container",
+        "target_point": "rim"
+    },
+    {
+        "subtask": "Place the bowl",
+        "action": "place",
+        "ee_orientation": "vertical",
+        "entity_shape": "other",
+        "target_point": "top"
+    }
+]

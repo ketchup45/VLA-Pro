@@ -1,0 +1,16 @@
+[
+    {
+        "subtask": "Grab the baked bread",
+        "action": "pick",
+        "ee_orientation": "vertical",
+        "entity_shape": "cuboid",
+        "target_point": "center"
+    },
+    {
+        "subtask": "Place the baked bread",
+        "action": "place",
+        "ee_orientation": "vertical",
+        "entity_shape": "other",
+        "target_point": "top"
+    }
+]

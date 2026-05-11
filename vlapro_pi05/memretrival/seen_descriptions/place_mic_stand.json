@@ -1,0 +1,16 @@
+[
+    {
+        "subtask": "Pick up the microphone",
+        "action": "pick",
+        "ee_orientation": "vertical",
+        "entity_shape": "lying_cylindrical",
+        "target_point": "midpoint"
+    },
+    {
+        "subtask": "Place the microphone",
+        "action": "place",
+        "ee_orientation": "vertical",
+        "entity_shape": "other",
+        "target_point": "top"
+    }
+]

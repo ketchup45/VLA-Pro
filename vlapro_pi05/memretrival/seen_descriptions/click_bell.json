@@ -1,0 +1,9 @@
+[
+    {
+        "subtask": "click switch",
+        "action": "press",
+        "ee_orientation": "vertical",
+        "entity_shape": "other",
+        "target_point": "center"
+    }
+]
