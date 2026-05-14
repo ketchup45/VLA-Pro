@@ -21,9 +21,9 @@ seen_tasks = [
     "place_mic_stand",
     "place_bell_stand",
 ]
-lora_dir = "/path/to/remote/work/policy/pi05_rag_new/memretrival/loras"
+lora_dir = "/path/to/memretrival/loras"
 top_k = 0  
-QWEN_URL = "http://127.0.0.1:6666/infer"
+EXTRACT_URL = "http://127.0.0.1:6666/infer"
 HTTP_TIMEOUT = 120
 
 def _to_pil(rgb_img):
@@ -75,7 +75,7 @@ def get_loras_weights(language_str: str, rgb_img: Image.Image, take_action_cnt) 
     }
 
     try:
-        resp = requests.post(QWEN_URL, data=data, files=files, timeout=HTTP_TIMEOUT)
+        resp = requests.post(EXTRACT_URL, data=data, files=files, timeout=HTTP_TIMEOUT)
         if resp.status_code != 200:
             return {}
         out = resp.json()
